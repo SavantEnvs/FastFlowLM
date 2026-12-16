@@ -1,0 +1,2 @@
+# Keep the full repo (incl. .git) in the build context; drop only local mayhem build output.
+mayhem/out/

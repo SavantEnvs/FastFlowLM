@@ -1,0 +1,9 @@
+project: savantenvs/FastFlowLM
+target: fuzz_chat_parse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_chat_parse/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_chat_parse
+    libfuzzer: true
+    timeout: 5

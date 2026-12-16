@@ -1,0 +1,9 @@
+project: savantenvs/FastFlowLM
+target: fuzz_transcript
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_transcript/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_transcript
+    libfuzzer: true
+    timeout: 5

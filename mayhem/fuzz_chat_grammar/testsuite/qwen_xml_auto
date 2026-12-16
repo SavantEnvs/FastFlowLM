@@ -1,0 +1,8 @@
+{"tools": [{"type": "function", "function": {"name": "get_weather", "description": "w", "parameters": {"type": "object", "properties": {"city": {"type": "string"}, "days": {"type": "integer", "minimum": 1}}, "required": ["city"]}}}]}
+<tool_call>
+<function=get_weather>
+<parameter=city>
+Tokyo
+</parameter>
+</function>
+</tool_call>

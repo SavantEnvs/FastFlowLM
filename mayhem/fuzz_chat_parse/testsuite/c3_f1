@@ -1,0 +1,1 @@
+<|tool_call_start|>[get_weather(city="Paris", days=3)]<|tool_call_end|>done

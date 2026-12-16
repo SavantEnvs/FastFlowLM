@@ -1,0 +1,5 @@
+
+http://192.168.1.5:8080
+[::1]:52625
+/api/show/llama3.2:1b
+{"model":"m","input":["a","b"],"query":"q","documents":["d"]}

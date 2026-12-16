@@ -1,0 +1,9 @@
+project: savantenvs/FastFlowLM
+target: fuzz_audio_reader
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_audio_reader/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_audio_reader
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,1 @@
+<think>reasoning</think>Hello <tool_call>{"name":"f","arguments":{}}</tool_call>

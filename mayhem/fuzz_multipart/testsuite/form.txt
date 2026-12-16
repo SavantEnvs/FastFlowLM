@@ -1,0 +1,15 @@
+multipart/form-data; boundary=XyZ
+--XyZ
+Content-Disposition: form-data; name="model"
+
+whisper-v3
+--XyZ
+Content-Disposition: form-data; name="file"; filename="a.wav"
+Content-Type: audio/wav
+
+RIFF0000WAVE
+--XyZ
+Content-Disposition: form-data; name="language"
+
+en
+--XyZ--
